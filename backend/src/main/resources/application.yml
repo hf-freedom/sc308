@@ -1,0 +1,10 @@
+server:
+  port: 8005
+
+spring:
+  application:
+    name: pharmacy-inventory-system
+
+logging:
+  level:
+    com.pharmacy: DEBUG
